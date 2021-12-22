@@ -1,4 +1,4 @@
-# What is Duplica?
+## What is Duplica?
 Duplica is an iPhone and iPad app that allow to mirror and share your device's screen (and audio) to a guest in an easy and fast way.
 
 # How does Duplica Work?
