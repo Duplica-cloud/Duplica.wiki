@@ -1,4 +1,4 @@
-This is the Wiki of [Duplica](https://duplica.cloud/)!
+This is the official Wiki of [Duplica](https://duplica.cloud/)!
 
 Here you can find more information about Duplica
 
