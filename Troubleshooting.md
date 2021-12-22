@@ -70,13 +70,13 @@ The High-Quality settings is a high bandwidth/resource consumer, if enabling it 
 
 ## Web Sharing
 
-### In the destination browser I received the message "Too many connections"
+### In the destination browser, I receive the message "Too many connections"
 Currently, it is possible to share the screen to only one destination device at a time.
 
-It happens when more than one destination device is connected (trying to connect) using the same Duplica Link.
-Close all the browser tabs/windows of Duplica you have opened and try again.
+The message appears when more than one destination device is connected (trying to connect) using the same Duplica Link.
+To solve it, close all the browser tabs/windows of Duplica you have opened and try again.
 
-If the problem persists, reset the Duplica Link and share it again with the destination.
+If the problem persists, the source has to reset the Duplica Link and share the new one with the destination.
 
 ### I get the message "Duplica Link not valid"
 The Duplica Link you have provided is not valid, contact the sender of the Duplica Link and check if it is correct.
