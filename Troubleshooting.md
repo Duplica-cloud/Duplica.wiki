@@ -7,8 +7,8 @@
 
 ### Destination (Destination user, Destination device)
 - He is the user/device that will watch on a web browser the screen shared by the Source.
-- He receives the Duplica Link from the Source and open it in the web browser.
-- He doesn't use Duplica app but only the web browser
+- He receives the Duplica Link from the Source and open it in a web browser.
+- He doesn't use Duplica app but only the web browser.
 
 ## Chromecast Sharing
 
