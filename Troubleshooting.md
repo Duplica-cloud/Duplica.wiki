@@ -1,3 +1,19 @@
+## Terms
+
+### Source (Source user, Source device)
+He is the user/device that begins the screen sharing. 
+
+He generates the Duplica Link and shares it (via AirDrop, WhatsApp, Email, Sms ...) to the Destination device.
+
+He uses the Duplica app to "grab" the screen of his device and send it to the Destination device.
+
+### Destination (Destination user, Destination device)
+He is the user/device that will watch on a web browser the screen shared by the Source.
+
+He receives the Duplica Link from the Source and open it in the web browser.
+
+He doesn't use Duplica app but only the web browser
+
 ## Chromecast Sharing
 
 ### The app is not able to find a Chromecast device
