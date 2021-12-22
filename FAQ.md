@@ -6,8 +6,17 @@ Once the app is installed and started, a Duplica Link is generated.
 The Duplica Link is the way to grant the secure access to your screen mirroring and must be shared with the guest.
 With the Duplica Link the guest will be able to watch your shared screen in a web browser in real time.
 
-### How many guests can watch my session?
-Currently each session can be watched by one guest at time.
+## Which devices are supported?
+Duplica is compatible with:
+- Chromecast
+- Any modern web browser (Chrome, Safari, Firefox, Edge)
+  
+Because Duplica uses the browser as destination of a shared iPhone screen, it is compatible with any device that has a browser:
+  
+- Desktop
+- Tablet
+- Smartphone
+- Smart TV
 
 ### Where can I find a tutorial?
 [Here](https://ragian.medium.com/how-to-share-your-iphone-and-ipad-screen-remotely-with-duplica-25b3eb49e8d) you can find a detailed guide on how to use Duplica.
@@ -28,3 +37,21 @@ The Duplica Plus plan is available as in-app purchase in the Apple App Store.
 
 ### Is Duplica available for Android also?
 No, currently Duplica is available only for iOs devices (iPhone and iPad).
+
+## Can I share multiple devices to a single computer?
+Yes it is possible share multiple devices to a single computer screen by generating a Duplica Link on each device and share them with the computer (open them in a separate web browser tab or windows).
+
+## Can I share the screen of my device to multiple computers?
+No, currently it is possible to share the screen of the iPhone or iPad to only one device at time
+
+# Why the app says it's recording?
+This is the way the iPhone/iPad warns you that you are sharing your video with someone. We don't record any information about the content of the stream on our servers.
+
+## Can I share the screen with a device that is not in my network?
+Yes it is possible for the web sharing. For the sharing to a Chromecast it is mandatory that the source device and the Chromecast are in the same local network.
+
+## Can I share the screen using the cellular network?
+Yes it is possible for the web sharing.
+
+## It is possible to have a special version for my Business?
+Yes it is possible. For pricing and conditions send an email to info@duplica.cloud
