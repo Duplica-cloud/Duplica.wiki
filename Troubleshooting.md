@@ -52,7 +52,7 @@ You can choose 3 different settings:
 - Balanced (default)
 - High Quality
 
-The High-Quality settings is a high bandwidth/resource consumer, if enabling it you will see some delay we suggest to fallback to Balanced or Speed
+The High-Quality settings is a high bandwidth/resource consumer, if enabling it you will see some delay we suggest to fallback to Balanced or Speed.
 
 ## Chromecast Sharing
 
