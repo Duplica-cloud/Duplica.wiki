@@ -1,5 +1,12 @@
 This is the Wiki of [Duplica](https://duplica.cloud/)!
 
-Here you can find more information about Duplica, a [FAQ](https://github.com/Duplica-cloud/Duplica/wiki/FAQ) and the [Troubleshooting](https://github.com/Duplica-cloud/Duplica/wiki/Troubleshooting).
+Here you can find more information about Duplica
 
+ <a href="https://github.com/Duplica-cloud/Duplica/wiki/Troubleshooting">
+   <img src="https://img.shields.io/badge/-Troubleshooting-ff6767?style=for-the-badge" alt="Troubleshooting">
+   </a>
+
+  <a href="https://github.com/Duplica-cloud/Duplica/wiki/FAQ">
+   <img src="https://img.shields.io/badge/-FAQ-ffca85?style=for-the-badge" alt="FAQ">
+   </a>
 
