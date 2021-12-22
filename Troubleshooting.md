@@ -18,15 +18,20 @@ Because some apps impose limitations and don't allow screen capturing. In that c
 ### I'm not able to start the screen sharing from the app
 If you press the button to share the screen and the sharing doesn't start and you don't see the system advice "Recording", you have to restart your device and try again.
 
-### I can't listen to the audio
-- The audio is available only with Duplica Plus.
-- In web sharing the sharing starts with volume = 0, you can increase it by clicking on the volume icon (bottom right) in the destination browser.
+### There is no sound (audio doesn't work)
+The Duplica Free does not support audio sharing, upgrade to Duplica Plus to have this feature.
+
+With Duplica Plus, in web sharing the sharing starts with volume = 0, you can increase it by clicking on the volume icon (bottom right) in the destination browser.
 
 ### The app stop sharing when the device is locked
 This is a limitation of iOS that avoid screen sharing in the background for performance and privacy reason.
 
 ### In some cases is not possible to rotate the image
+The Duplica Free does not support automatic screen rotation, upgrade to Duplica Plus to have this feature.
 This happens because some apps don't implement the system rotation.
+
+### The destination watch a black/white screen
+The Duplica Free does support only black/white screen sharing, upgrade to Duplica Plus to have this feature.
 
 ## The quality of audio/video is poor
 The quality of streaming depends from:
