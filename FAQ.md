@@ -6,7 +6,7 @@ Once the app is installed and started, a Duplica Link is generated.
 The Duplica Link is the way to grant the secure access to your screen mirroring and must be shared with the guest.
 With the Duplica Link the guest will be able to watch your shared screen in a web browser in real time.
 
-## Which devices are supported?
+### Which devices are supported?
 Duplica is compatible with:
 - Chromecast
 - Any modern web browser (Chrome, Safari, Firefox, Edge)
