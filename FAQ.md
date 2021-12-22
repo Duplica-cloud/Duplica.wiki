@@ -1,7 +1,7 @@
 ## What is Duplica?
 Duplica is an iPhone and iPad app that allow to mirror and share your device's screen (and audio) to a guest in an easy and fast way.
 
-# How does Duplica Work?
+### How does Duplica Work?
 Once the app is installed and started, a Duplica Link is generated.
 The Duplica Link is the way to grant the secure access to your screen mirroring and must be shared with the guest.
 With the Duplica Link the guest will be able to watch your shared screen in a web browser in real time.
