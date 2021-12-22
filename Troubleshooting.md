@@ -16,7 +16,7 @@
 Because some apps impose limitations and don't allow screen capturing. In that case, you will see a black screen on the destination device.
 
 ### I'm not able to start the screen sharing from the app
-If you press the button to share the screen and the sharing doesn't start and you don't see the system advice "Recording"  restart your device and try again.
+If you press the button to share the screen and the sharing doesn't start and you don't see the system advice "Recording", you have to restart your device and try again.
 
 ### I can't listen to the audio
 - The audio is available only with Duplica Plus.
