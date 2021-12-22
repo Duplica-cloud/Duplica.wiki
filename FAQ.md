@@ -43,7 +43,7 @@ The Duplica Plus plan is available as in-app purchase in the Apple App Store.
 ### Is Duplica available for Android also?
 No, currently Duplica is available only for iOs devices (iPhone and iPad).
 
-## Can I share multiple devices to a single computer?
+### Can I share multiple devices to a single computer?
 Yes it is possible share multiple devices to a single computer screen by generating a Duplica Link on each device and share them with the computer (open them in a separate web browser tab or windows).
 
 ### Can I share the screen of my device to multiple computers?
