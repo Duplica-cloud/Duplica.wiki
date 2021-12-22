@@ -57,16 +57,16 @@ The High-Quality settings is a high bandwidth/resource consumer, if enabling it 
 ## Chromecast Sharing
 
 ### The app is not able to find a Chromecast device
-1) Make sure the source device and the Chromecast are on the same network
+1) Make sure the source device and the Chromecast are on the same network.
 2) Check if the "Local Network Permission" is granted going in the menu of the device in the section 
 
 `Settings -> Privacy -> Local Network`
 
    and enable this permission for Duplica 
 
-3) Check if your router has the configuration "Ap isolation" enabled (disable it if yes)
-4) Try to restart your device (iPhone/iPad and Chromecast)
-5) Try to restart your router(s)
+3) Check if your router has the configuration "Ap isolation" enabled and disable it.
+4) Try to restart your device (iPhone/iPad and Chromecast).
+5) Try to restart your router(s).
 
 ## Web Sharing
 
