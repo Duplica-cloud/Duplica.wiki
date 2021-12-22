@@ -20,7 +20,7 @@ If you press the button to share the screen and the sharing doesn't start and yo
 
 ### I can't listen to the audio
 - The audio is available only with Duplica Plus.
-- In web sharing the sharing starts with volume = 0, you can increase it by clicking on the volume icon (bottom right) in the destination browser
+- In web sharing the sharing starts with volume = 0, you can increase it by clicking on the volume icon (bottom right) in the destination browser.
 
 ### The app stop sharing when the device is locked
 This is a limitation of iOS that avoid screen sharing in the background for performance and privacy reason.
