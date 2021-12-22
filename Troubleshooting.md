@@ -25,9 +25,6 @@ If you press the button to share the screen and the sharing doesn't start and yo
 ### The app stop sharing when the device is locked
 This is a limitation of iOS that avoid screen sharing in the background for performance and privacy reason.
 
-### How can I improve the stream performance?
-If the source and the destination device are in the same network you can disable 
-
 ### In some cases is not possible to rotate the image
 This happens because some apps don't implement the system rotation.
 
