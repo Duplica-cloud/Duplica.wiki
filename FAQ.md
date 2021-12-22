@@ -18,8 +18,12 @@ Because Duplica uses the browser as destination of a shared iPhone screen, it is
 - Smartphone
 - Smart TV
 
+### Where can I download Duplica?
+You can download Duplica to mirror the screen of the iPhone or iPad remotely from the [Apple App Store](https://apps.apple.com/it/app/id1552623883?ref=faq.github)
+You can find more information about how to share the display of iPhone [https://duplica.cloud/](duplica.cloud/)
+
 ### Where can I find a tutorial?
-[Here](https://ragian.medium.com/how-to-share-your-iphone-and-ipad-screen-remotely-with-duplica-25b3eb49e8d) you can find a detailed guide on how to use Duplica.
+[Here](https://ragian.medium.com/how-to-share-your-iphone-and-ipad-screen-remotely-with-duplica-25b3eb49e8d) you can find a detailed guide on how to share the screen of iOs device using the app Duplica.
 
 ### How is Duplica different from AirPlay?
 Duplica is different from Apple AirPlay because AirPlay works only in a local network, Duplica instead works over internet so it is possible to share the screen to a viewer that lives in the other part of the world.
@@ -41,17 +45,17 @@ No, currently Duplica is available only for iOs devices (iPhone and iPad).
 ## Can I share multiple devices to a single computer?
 Yes it is possible share multiple devices to a single computer screen by generating a Duplica Link on each device and share them with the computer (open them in a separate web browser tab or windows).
 
-## Can I share the screen of my device to multiple computers?
+### Can I share the screen of my device to multiple computers?
 No, currently it is possible to share the screen of the iPhone or iPad to only one device at time
 
-# Why the app says it's recording?
+### Why the app says it's recording?
 This is the way the iPhone/iPad warns you that you are sharing your video with someone. We don't record any information about the content of the stream on our servers.
 
-## Can I share the screen with a device that is not in my network?
+### Can I share the screen with a device that is not in my network?
 Yes it is possible for the web sharing. For the sharing to a Chromecast it is mandatory that the source device and the Chromecast are in the same local network.
 
-## Can I share the screen using the cellular network?
+### Can I share the screen using the cellular network?
 Yes it is possible for the web sharing.
 
-## It is possible to have a special version for my Business?
+### It is possible to have a special version for my Business?
 Yes it is possible. For pricing and conditions send an email to info@duplica.cloud
