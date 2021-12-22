@@ -1,4 +1,4 @@
-This is the official Wiki of [Duplica](https://duplica.cloud/)!
+This is the official Wiki of [Duplica](https://duplica.cloud/) the app to share the screen of iPhone remotely with a link.
 
 Here you can find more information about Duplica
 
