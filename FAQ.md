@@ -20,6 +20,7 @@ Because Duplica uses the browser as destination of a shared iPhone screen, it is
 
 ### Where can I download Duplica?
 You can download Duplica to mirror the screen of the iPhone or iPad remotely from the [Apple App Store](https://apps.apple.com/it/app/id1552623883?ref=faq.github)
+
 You can find more information about how to share the display of iPhone [https://duplica.cloud/](duplica.cloud/)
 
 ### Where can I find a tutorial?
