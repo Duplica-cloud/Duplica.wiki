@@ -29,7 +29,7 @@ This is a limitation of iOS that avoid screen sharing in the background for perf
 ### In some cases is not possible to rotate the image
 The Duplica Free does not support automatic screen rotation, upgrade to Duplica Plus to have this feature.
 
-This happens because some apps don't implement the system rotation.
+This could happen also because some apps don't implement the system rotation.
 
 ### The destination watch a black/white screen
 The Duplica Free does support only black/white screen sharing, upgrade to Duplica Plus to have this feature.
