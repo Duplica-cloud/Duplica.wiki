@@ -2,7 +2,7 @@
 
 ### Source (Source user, Source device)
 - He is the user/device that begins the screen sharing. 
-- He generates the Duplica Link and shares it (via AirDrop, WhatsApp, Email, Sms ...) to the Destination device.
+- He generates the Duplica Link and shares it (via AirDrop, WhatsApp, Email, Sms ...) to the Destination.
 - He uses the Duplica app to "grab" the screen of his device and send it to the Destination device.
 
 ### Destination (Destination user, Destination device)
