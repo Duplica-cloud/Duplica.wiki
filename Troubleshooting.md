@@ -34,7 +34,7 @@ This could happen also because some apps don't implement the system rotation.
 ### The destination watch a black/white screen
 The Duplica Free does support only black/white screen sharing, upgrade to Duplica Plus to have this feature.
 
-## The quality of audio/video is poor
+### The quality of audio/video is poor
 The quality of streaming depends from:
 - the network bandwidth 
 - the performance of the device (an iPhone 6s has less performance than an iPhone 13)
